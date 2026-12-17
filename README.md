@@ -10,9 +10,6 @@ Systems Engineering student & Software Developer
 Interested_in = "Backend development, APIs, Linux and Lowlevel Systems" 
 
 Linux = "Linux enthusiast who enjoys working with Debian and Neovim"
-
-Stack = [ "Angular", "Flask", "MariaDB/MySQL" ]
-
   ```
 
 ![EJ-PJ's Streak](https://github-readme-streak-stats.herokuapp.com/?user=EJ-PJ&theme=gruvbox&hide_border=true)
